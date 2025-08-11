@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reekon Extensions - Download</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Reekon Extension</h1>
+            <p>Powerful development tools for VS Code and your browser. Enhance your workflow with Reekon's suite of productivity extensions.</p>
+        </div>
+
+        <div class="downloads">
+            <!-- VS Code Extension -->
+            <div class="download-card">
+                <div class="card-header">
+                    <div class="card-icon">📝</div>
+                    <h3 class="card-title">VS Code Extension</h3>
+                    <p class="card-subtitle">VSIX Package <span class="status stable">Stable</span></p>
+                </div>
+                
+                <button class="download-btn" onclick="downloadFile('reekon-vscode-1.0.0.vsix', 'vsix')">
+                    📦 Download VSIX (v1.0.0)
+                </button>
+                
+                <div class="install-instructions">
+                    <h4>Installation Instructions:</h4>
+                    <ol>
+                        <li>Download the VSIX file above</li>
+                        <li>Open VS Code</li>
+                        <li>Press <code>Ctrl+Shift+P</code> (or <code>Cmd+Shift+P</code> on Mac)</li>
+                        <li>Type "Install from VSIX" and select it</li>
+                        <li>Choose the downloaded VSIX file</li>
+                        <li>Reload VS Code when prompted</li>
+                    </ol>
+                </div>
+            </div>
+
+            <!-- Browser Extension -->
+            <div class="download-card">
+                <div class="card-header">
+                    <div class="card-icon">🌐</div>
+                    <h3 class="card-title">Browser Extension</h3>
+                    <p class="card-subtitle">Web Extension Package <span class="status beta">Beta</span></p>
+                </div>
+                
+                <button class="download-btn" onclick="downloadFile('reekon-chrome-1.0.0.zip', 'chrome')">
+                    🔧 Download for Chrome/Edge (v1.0.0)
+                </button>
+                
+                <button class="download-btn secondary" onclick="downloadFile('reekon-firefox-1.0.0.xpi', 'firefox')">
+                    🦊 Download for Firefox (v1.0.0)
+                </button>
+                
+                <div class="install-instructions">
+                    <h4>Chrome/Edge Installation:</h4>
+                    <ol>
+                        <li>Download and extract the ZIP file</li>
+                        <li>Open chrome://extensions/ (or edge://extensions/)</li>
+                        <li>Enable "Developer mode"</li>
+                        <li>Click "Load unpacked" and select the extracted folder</li>
+                    </ol>
+                    
+                    <h4 style="margin-top: 1rem;">Firefox Installation:</h4>
+                    <ol>
+                        <li>Download the XPI file</li>
+                        <li>Open about:addons in Firefox</li>
+                        <li>Click the gear icon → "Install Add-on From File"</li>
+                        <li>Select the downloaded XPI file</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+
+        <div class="version-info">
+            <p>Last updated: <span id="lastUpdated">August 10, 2025</span></p>
+            <p>Total downloads: <span id="downloadCount">0</span></p>
+        </div>
+
+        <div class="footer">
+            <p>Having issues? <a href="mailto:support@reekon.dev">Contact Support</a> | <a href="#" onclick="showChangelog()">View Changelog</a></p>
+        </div>
+    </div>
+
+    <script src="app.js">
+     
+    </script>
+</body>
+</html>
